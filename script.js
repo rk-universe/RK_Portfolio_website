@@ -1,116 +1,30 @@
-const iconToggle = document.querySelector('.toggle_icon');
-const navbarMenu = document.querySelector('.menu');
-const menuLinks = document.querySelectorAll('.menu_link');
-const iconClose = document.querySelector('.close_icon');
+const menu=document.querySelector('nav ul');
+document.querySelector('.burger').onclick=()=>menu.classList.toggle('open');
+menu.onclick=()=>menu.classList.remove('open');
+const links=[...document.querySelectorAll('nav ul a')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id))}}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section[id]').forEach(s=>io.observe(s));
+document.getElementById('yr').textContent=new Date().getFullYear();
 
-iconToggle.addEventListener('click', () => {
-    navbarMenu.classList.toggle('active');
-});
-
-iconClose.addEventListener('click', () => {
-    navbarMenu.classList.remove('active');
-});
-
-menuLinks.forEach((menuLink) => {
-    menuLink.addEventListener('click', () => {
-      navbarMenu.classList.remove('active');
-    })
-})
-
-// change background header
-
-function scrollHeader() {
-const header = document.getElementById('header');
-this.scrollY >= 20 ? header.classList.add('active'): header.classList.remove('active');
-}
-window.addEventListener('scroll',scrollHeader )
-
-/* Hero type effect */
-const typed = document.querySelector('.typed');
-if(typed) {
-    let typed_strings = typed.getAttribute('data-typed-items');
-    typed_strings = typed_strings.split(',');
-    new Typed('.typed', {
-        strings: typed_strings,
-        loop: true,
-        typeSpeed: 100,
-        backSpeed: 50,
-    })
-}
-
-// Scroll section action link
-const sections = document.querySelectorAll('section[id]');
-console.log(sections)
-
-function scrollActive() {
-  // Use scrollY for vertical scroll position (recommended)
-  const scrollY = window.scrollY;
-
-  sections.forEach(section => {
-    const sectionHeight = section.offsetHeight;
-    const sectionTop = section.offsetTop - 50; // Adjust offset as needed
-
-    const sectionId = section.getAttribute('id');
-
-    // Check if section is in view
-    if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
-      // Find corresponding link in menu with matching href
-      document.querySelector('.menu a[href *=' + sectionId + ']').classList.add('active-link');
-    } else {
-      // Remove active-link class if section is not in view
-      document.querySelector('.menu a[href *=' + sectionId + ']').classList.remove('active-link');
-    }
-  });
-}
-
-// Call scrollActive when scrolling
-window.addEventListener('scroll', scrollActive);
-
-// Resume scroll
-// const pages = document.querySelectorAll('.page');
-// const resume = document.querySelectorAll('.resume');
-
-// function resumeActive() {
-//     const scrollY = window.scrollY;
-
-//     pages.forEach(page => {
-//         const sectionHeight = page.offsetHeight;
-//         const sectionTop = page.offsetTop - 50;
-
-//         let sectionId = page.getAttribute('id');
-
-//         if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
-//             document.querySelector('.resume_tabs a[href *=' + sectionId + ']').classList.add('current');
-//         }
-//         else {
-//             document.querySelector('.resume_tabs a[href *=' + sectionId + ']').classList.remove('current');
-//         }
-//     });
-// }
-
-// window.addEventListener('scroll', resumeActive);
-
-const pages = document.querySelectorAll('.page');
-const resumeTabs = document.querySelectorAll('.resume_tabs a');
-
-function resumeActive() {
-    const scrollY = window.scrollY;
-
-    pages.forEach(page => {
-        const sectionTop = page.offsetTop-150;
-        const sectionHeight = page.offsetHeight;
-        const sectionId = page.getAttribute('id');
-
-        if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
-            resumeTabs.forEach(tab => {
-                if (tab.getAttribute('href') === '#' + sectionId) {
-                    tab.classList.add('current');
-                } else {
-                    tab.classList.remove('current');
-                }
-            });
-        }
-    });
-}
-
-window.addEventListener('scroll', resumeActive);
+/* theme */
+const root=document.documentElement,sv=localStorage.getItem('t');
+root.dataset.theme=sv||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');
+document.getElementById('theme').onclick=()=>{const t=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=t;localStorage.setItem('t',t)};
+/* typed roles */
+const words=['performance-critical backend systems','trading & risk platforms','multithreaded C#/C++ apps','LLM-powered browser agents','MCP servers and AI tools'];
+let wi=0,ci=0,del=false;const tp=document.getElementById('typed');
+(function tick(){const w=words[wi];tp.textContent=w.slice(0,ci+=del?-1:1);let d=del?30:70;
+if(!del&&ci===w.length){del=true;d=1400}else if(del&&ci===0){del=false;wi=(wi+1)%words.length;d=300}setTimeout(tick,d)})();
+/* reveal + counters */
+document.querySelectorAll('h2,.about p,.job,.card,.sk>div,.two>div,.stat,.contact p,.contact .btns').forEach((e,i)=>{e.classList.add('rv');e.style.transitionDelay=(i%4)*80+'ms'});
+const count=el=>{const to=+el.dataset.to,s=el.dataset.suf;let n=0;const st=Math.max(1,to/50);const t=setInterval(()=>{n=Math.min(to,n+st);el.textContent=Math.round(n)+s;if(n>=to)clearInterval(t)},25)};
+const rio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');const b=e.target.querySelector('b[data-to]');if(b)count(b);rio.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(e=>rio.observe(e));
+/* project filter */
+document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
+document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('on',x===b));
+document.querySelectorAll('.card').forEach(c=>c.classList.toggle('hide',b.dataset.f!=='all'&&!c.dataset.c.split(' ').includes(b.dataset.f)))});
+/* scroll bar + back to top */
+const bar=document.getElementById('bar'),up=document.getElementById('up');
+addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=scrollY/(h.scrollHeight-innerHeight)*100+'%';up.classList.toggle('show',scrollY>500)});
+up.onclick=()=>scrollTo({top:0,behavior:'smooth'});
