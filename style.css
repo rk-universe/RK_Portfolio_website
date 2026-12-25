@@ -278,11 +278,15 @@ code {
 
 .hero-band-img {
   position: absolute;
-  inset: 0;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
   width: 100%;
+  max-width: 1480px;
   height: 100%;
   object-fit: cover;
-  object-position: right center;
+  object-position: center center;
   pointer-events: none;
   z-index: 0;
   mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.72) 0%, #000 18%, #000 68%, transparent 100%);
@@ -2066,6 +2070,8 @@ code {
   .hero-band { min-height: 560px; align-items: center; }
   .hero-band-img {
     display: block;
+    left: 0;
+    max-width: none;
     transform: none;
     object-position: 100% 10%;
     opacity: 0.56;
@@ -2120,6 +2126,8 @@ code {
   .nav-resume { display: none; }
   .hero-band { min-height: auto; align-items: flex-end; }
   .hero-band-img {
+    left: 0;
+    max-width: none;
     bottom: auto;
     height: 410px;
     transform: none;
