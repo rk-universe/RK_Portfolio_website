@@ -286,33 +286,47 @@
     const cycleKeys = ['who', 'perf', 'mcp', 'shayari'];
     let cycleIdx = 0;
 
+    const countTokens = (str) => (str.trim() ? str.trim().split(/\s+/).length : 0);
+
     const runAgent = (payload) => {
       clearTimeout(typeTimer);
       agentReply.hidden = false;
       agentWidget.dataset.state = 'typing';
-      if (agentStatus) agentStatus.textContent = 'typing…';
+      const totalToks = countTokens(payload.text);
+      if (agentStatus) agentStatus.textContent = `0 / ${totalToks} tokens`;
       agentTrace.textContent = payload.trace;
       agentAnswer.textContent = '';
 
       if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
         agentAnswer.textContent = payload.text;
         agentWidget.dataset.state = 'done';
-        if (agentStatus) agentStatus.textContent = 'done';
+        if (agentStatus) agentStatus.textContent = `${totalToks} / ${totalToks} tokens`;
         return;
       }
 
-      let i = 0;
+      // Stream token by token (preserving newlines) so the token counter matches output exactly
+      const parts = payload.text.split(/(\s+)/);
+      let idx = 0;
+      let shownToks = 0;
+      let out = '';
       const step = () => {
-        i += 1;
-        agentAnswer.textContent = payload.text.slice(0, i);
-        if (i < payload.text.length) {
-          typeTimer = setTimeout(step, payload.text[i - 1] === '\n' ? 95 : 18);
-        } else {
+        if (idx >= parts.length) {
           agentWidget.dataset.state = 'done';
-          if (agentStatus) agentStatus.textContent = 'done';
+          if (agentStatus) agentStatus.textContent = `${totalToks} / ${totalToks} tokens`;
+          return;
         }
+        const chunk = parts[idx];
+        idx += 1;
+        out += chunk;
+        agentAnswer.textContent = out;
+        if (chunk.trim()) {
+          shownToks += 1;
+          if (agentStatus) agentStatus.textContent = `${shownToks} / ${totalToks} tokens`;
+        }
+        const delay = chunk.includes('\n') ? 130 : chunk.trim() ? 65 : 0;
+        typeTimer = setTimeout(step, delay);
       };
-      typeTimer = setTimeout(step, 260);
+      typeTimer = setTimeout(step, 240);
     };
 
     if (agentMascot) {
