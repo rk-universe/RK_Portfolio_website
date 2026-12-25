@@ -1,70 +1,688 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Rahul Kumawat | Software Engineer</title>
-<meta name="description" content="Rahul Kumawat, Software Engineer at Nerve Solutions, Mumbai. C#, .NET, C++, Java, trading risk systems and agentic AI.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css"></head>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Rahul Kumawat — Software Engineer · Systems &amp; Agentic AI</title>
+  <meta name="description" content="Rahul Kumawat, Software Engineer at Nerve Solutions, Mumbai. Performance-critical trading &amp; risk systems in C#, .NET, C++, Java, and Agentic AI with LangChain and MCP.">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Rahul Kumawat — Software Engineer">
+  <meta property="og:description" content="Low-latency trading &amp; risk engineering (~40% faster liquidation module) and hands-on Agentic AI with LangChain, NVIDIA Nemotron &amp; MCP.">
+  <meta property="og:image" content="images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Rahul Kumawat — Software Engineer">
+  <meta name="twitter:description" content="Software Engineer at Nerve Solutions building performance-critical systems and Agentic AI tooling.">
+  <meta name="twitter:image" content="images/og-image.png">
+  <meta name="theme-color" content="#09090b">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
 <body>
-<div id="bar"></div><nav><div class="wrap"><a class="brand" href="#top">Rahul Kumawat</a>
-<ul><li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li></ul>
-<button class="theme" id="theme" aria-label="Toggle theme">◐</button><button class="burger" aria-label="Menu">☰</button></div></nav>
-<header class="hero" id="top"><div class="blob a"></div><div class="blob b"></div><div class="wrap">
-<div><div class="eyebrow">Hello, I'm</div><h1>Rahul Kumawat</h1>
-<div class="role">Software Engineer · Nerve Solutions</div><div class="typed-line">I build <span id="typed"></span><i class="caret"></i></div>
-<p class="lead">I build performance-critical backend and desktop systems in C#, .NET, C++ and Java. Currently working on NPrime RMS, an enterprise-grade trading and risk management platform, while building towards agentic AI development with LLMs, LangChain and MCP.</p>
-<div class="btns"><a class="btn pri" href="https://drive.google.com/file/d/1edEAuRjwenWN_TgIj0YszdMdu3XwC2n8/view?usp=drive_link" target="_blank" rel="noopener">Download Resume</a><a class="btn" href="#contact">Get in touch</a></div>
-<div class="facts"><span>📍 Mumbai, India</span><span>2 years experience</span><span>B.E. CSE (AI &amp; ML)</span></div></div>
-<div class="pic"><img src="images/about2.jpeg" alt="Rahul Kumawat"><span class="fb b1">⚡ 91% faster liquidation</span><span class="fb b2">2 yrs experience</span></div></div></header>
-<section class="stats"><div class="wrap"><div class="stat"><b data-to="2" data-suf="+">0</b><span>Years experience</span></div><div class="stat"><b data-to="91" data-suf="%">0</b><span>Faster liquidation module</span></div><div class="stat"><b data-to="10" data-suf="+">0</b><span>Projects built</span></div><div class="stat"><b data-to="700" data-suf="+">0</b><span>Problems solved</span></div></div></section>
-<section class="alt about" id="about"><div class="wrap"><h2>About</h2>
-<p>I'm a Software Engineer with a B.E. in Computer Science and Engineering (AI &amp; ML) from Lokmanya Tilak College of Engineering, Mumbai University (CGPA 8.5/10).</p>
-<p>At Nerve Solutions I work on trading and risk management software where speed and correctness matter: multithreaded processing, algorithmic optimization and root-cause debugging. Before that, I built a CA management application from scratch at XtremSoft, handling architecture, system design and database design.</p>
-<p>My long-term direction is agentic AI development. My B.E. is in AI &amp; ML, and I have built an LLM-driven browser automation agent (LangChain, NVIDIA Nemotron, Selenium), an MSSQL MCP server, and fine-tuned Stable Diffusion XL with DreamBooth. I am combining that with my production engineering experience to build reliable AI-powered systems.</p>
-<p>Outside work I build AI/ML projects, contribute to open source, and solve problems on coding platforms (CodeChef rank 38 in the December Long Challenge, 700+ problems solved).</p></div></section>
-<section id="experience"><div class="wrap"><h2>Experience</h2><div class="tl">
-<div class="job"><h3>Software Engineer · <span class="co">Nerve Solutions</span></h3><div class="meta">May 2026 – Present · Lower Parel, Mumbai</div><ul>
-<li>Engineered and optimized a high-performance Liquidation Module, reducing execution time from ~10 seconds to 900 ms (91% improvement) through algorithmic optimization, efficient resource utilization and concurrent processing.</li>
-<li>Worked extensively with multithreaded architecture and concurrent execution, improving parallel task processing and throughput in performance-critical financial applications.</li>
-<li>Contributed to the development and enhancement of NPrime RMS (Risk Management System); implemented client-specific customizations, feature enhancements and business-rule changes.</li>
-<li>Integrated Early Pay-in (EPI) functionality into the existing RMS, implementing business workflows and backend logic while maintaining compatibility with the existing architecture.</li>
-<li>Diagnosed and resolved complex software defects through root-cause analysis, improving stability, reliability and operational efficiency.</li></ul></div>
-<div class="job"><h3>Junior Software Engineer · <span class="co">XtremSoft Technologies Pvt Ltd</span></h3><div class="meta">Dec 2024 – May 2026 · Mumbai</div><ul>
-<li>Built a Chartered Accountant (CA) Management Software from scratch, independently handling system architecture, system design and database design.</li>
-<li>Developed a modern Windows desktop application enabling Chartered Accountants to manage clients, employees, tasks and day-to-day business operations.</li>
-<li>Collaborated with the development team to synchronize mobile and desktop (EXE) applications, ensuring seamless data flow and coordination across platforms.</li>
-<li>Designed and implemented backend business logic, database operations and application workflows using C#, VB.NET, .NET Framework and MS SQL Server.</li>
-<li>Used Python for file scraping, automated data extraction and bulk database insertions to streamline data processing workflows.</li>
-<li>Worked with AWS and Windows Server for infrastructure, deployment and server-side operations; used Git for version control and collaboration.</li></ul></div>
-</div></div></section>
-<section class="alt" id="projects"><div class="wrap"><h2>Projects</h2><div class="filters"><button class="on" data-f="all">All</button><button data-f="agentic">Agentic AI</button><button data-f="ai">AI / ML</button><button data-f="web">Web</button><button data-f="tools">Tools</button></div><div class="grid">
-<article class="card" data-c="agentic ai"><h3>AI-Powered Web Automation</h3><p>A single prompt lets an LLM drive the browser through Selenium, navigating multi-page flows by analyzing HTML structure.</p><div class="tags"><span>Selenium</span><span>LangChain</span><span>NVIDIA Nemotron</span><span>Docker</span></div><a class="lk" href="https://github.com/rk-universe/WebAutomation" target="_blank" rel="noopener">View on GitHub →</a></article>
-<article class="card" data-c="agentic tools"><h3>MSSQL MCP Server</h3><p>Extended a Python library with MSSQL management features: .zip export of stored procedures and tables, table comparison, and ALTER TABLE script generation for schema sync.</p><div class="tags"><span>Python</span><span>MSSQL</span><span>MCP</span></div><a class="lk" href="https://github.com/rk-universe/mcp_servers" target="_blank" rel="noopener">View on GitHub →</a></article>
-<article class="card" data-c="ai"><h3>Stable Diffusion XL Fine-tuning App</h3><p>Personalized image generation by fine-tuning SDXL on user-uploaded images, optimized to run on minimal resources.</p><div class="tags"><span>DreamBooth</span><span>Hugging Face</span><span>Firebase</span></div><a class="lk" href="https://github.com/rk-universe/ImageInfy" target="_blank" rel="noopener">View on GitHub →</a></article>
-<article class="card" data-c="ai"><h3>Skin Cancer Classification</h3><p>CNN model trained on the HAM10000 dataset to classify skin lesions.</p><div class="tags"><span>Deep Learning</span><span>CNN</span><span>Python</span></div><a class="lk" href="https://github.com/rk-universe/skin_cancer_classification" target="_blank" rel="noopener">View on GitHub →</a></article>
-<article class="card" data-c="ai"><h3>Hand Gesture Control (CNN)</h3><p>Custom-collected gesture dataset and CNN model, with OpenCV, to control the screen and play games like Chrome Dino.</p><div class="tags"><span>CNN</span><span>OpenCV</span></div><a class="lk" href="https://github.com/rk-universe/Hand_gesture_By_CNN" target="_blank" rel="noopener">View on GitHub →</a></article>
-<article class="card" data-c="ai"><h3>Similar Product Recommender</h3><p>Fashion product finder using ImageNet embeddings and nearest-neighbour search.</p><div class="tags"><span>Embeddings</span><span>Nearest Neighbors</span></div><a class="lk" href="https://github.com/rk-universe/Similar_Product_Recomender" target="_blank" rel="noopener">View on GitHub →</a></article>
-<article class="card" data-c="ai"><h3>Gray-to-Color Image Translation</h3><p>Pix2Pix GAN that converts black-and-white images to color.</p><div class="tags"><span>GAN</span><span>Pix2Pix</span></div><a class="lk" href="https://github.com/rk-universe/Gray-to-Color-Image-Translation" target="_blank" rel="noopener">View on GitHub →</a></article>
-<article class="card" data-c="web"><h3>Blockchain Fundraising Platform</h3><p>Decentralized fundraising dApp with smart contracts for campaigns, donations and fund release.</p><div class="tags"><span>React</span><span>Hardhat</span><span>Polygon testnet</span></div><a class="lk" href="https://github.com/rk-universe/fund-collector" target="_blank" rel="noopener">View on GitHub →</a></article>
-<article class="card" data-c="web"><h3>QR File Transfer</h3><p>Send files between PC and mobile, or mobile to mobile, by scanning a QR code.</p><div class="tags"><span>JavaScript</span><span>Web</span></div><a class="lk" href="https://github.com/rk-universe/SendFileByQr" target="_blank" rel="noopener">View on GitHub →</a></article>
-<article class="card" data-c="ai"><h3>Shayari Generator</h3><p>LSTM trained on 10,000 web-scraped Shayaris to generate expressive text.</p><div class="tags"><span>TensorFlow</span><span>LSTM</span></div><a class="lk" href="https://github.com/rk-universe/Shayari_generation_using_LSTM" target="_blank" rel="noopener">View on GitHub →</a></article>
-</div><p style="margin-top:26px"><a class="btn" href="https://github.com/rk-universe/" target="_blank" rel="noopener">More on GitHub →</a></p></div></section>
-<section id="skills"><div class="wrap"><h2>Skills</h2><div class="sk">
-<div class="ai"><h3>AI &amp; Agentic Development</h3><div class="chips"><span>LLMs</span><span>LangChain</span><span>MCP (Model Context Protocol)</span><span>LLM Browser Automation</span><span>NVIDIA Nemotron</span><span>Hugging Face</span><span>Stable Diffusion &amp; DreamBooth</span><span>TensorFlow</span><span>NLP</span><span>Computer Vision (OpenCV)</span><span>CNN · LSTM · GAN</span></div></div>
-<div><h3>Languages</h3><div class="chips"><span>C#</span><span>VB.NET</span><span>C++</span><span>Java</span><span>Python</span><span>JavaScript</span><span>PHP</span><span>R</span><span>SQL</span></div></div>
-<div><h3>Frameworks &amp; Libraries</h3><div class="chips"><span>.NET</span><span>.NET Framework</span><span>WinForms</span><span>DevExpress</span><span>React.js</span><span>Flask</span><span>Node.js</span><span>TensorFlow</span><span>OpenCV</span></div></div>
-<div><h3>Tools &amp; Platforms</h3><div class="chips"><span>MS SQL Server</span><span>AWS</span><span>Git &amp; GitHub</span><span>Docker</span><span>Kubernetes</span><span>Jenkins</span><span>Windows Server</span><span>Linux</span></div></div>
-<div><h3>Core Competencies</h3><div class="chips"><span>Multithreading</span><span>Concurrent Programming</span><span>Performance Optimization</span><span>Backend Engineering</span><span>Risk Management Systems</span><span>OOP</span><span>SDLC</span></div></div>
-</div></div></section>
-<section class="alt" id="education"><div class="wrap two">
-<div><h3>Education</h3><ul><li><b>B.E. Computer Science and Engineering (AI &amp; ML)</b><br>Lokmanya Tilak College of Engineering · 2020 – 2024 · CGPA 8.5/10</li></ul></div>
-<div><h3>Achievements &amp; Certifications</h3><ul>
-<li>CodeChef rank 38 in the December Long Challenge; 700+ problems solved</li>
-<li>Completed all 4 Google Cloud milestones; AWS Emerging Talent Community member</li>
-<li>Google Cloud Big Data &amp; Machine Learning certificate</li>
-<li>Data Science &amp; ML Internship, Ybi Foundation (98% model accuracy)</li>
-<li>Open-source contributor</li></ul></div></div></section>
-<section class="contact" id="contact"><div class="wrap"><h2>Get in touch</h2>
-<p>I'm open to new opportunities. The best way to reach me is by email or LinkedIn.</p>
-<div class="btns"><a class="btn pri" href="mailto:kumawatrahul960@gmail.com">kumawatrahul960@gmail.com</a><a class="btn" href="tel:+919729140031">+91 97291 40031</a><a class="btn" href="https://www.linkedin.com/in/rahul-kumawat9" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/rk-universe/" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://leetcode.com/u/rk-universe/" target="_blank" rel="noopener">LeetCode</a></div></div></section>
-<footer>© <span id="yr"></span> Rahul Kumawat</footer>
-<button id="up" aria-label="Back to top">↑</button><script src="script.js"></script></body></html>
+  <div id="bar" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="nav-wrap">
+    <nav class="wrap nav" aria-label="Primary">
+      <a class="brand" href="#top">
+        <span class="monogram" aria-hidden="true">RK</span>
+        <span class="brand-name">Rahul Kumawat</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a class="nav-resume" href="https://drive.google.com/file/d/1edEAuRjwenWN_TgIj0YszdMdu3XwC2n8/view?usp=drive_link" target="_blank" rel="noopener">Resume <span aria-hidden="true">↗</span></a>
+        <button class="icon-btn burger" id="burger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Full-Width Editorial Hero Banner Card -->
+    <section class="hero-band">
+      <picture>
+        <source media="(max-width: 720px)" srcset="images/about2.jpeg">
+        <img class="hero-band-img" src="images/hero-banner.png" alt="Monochrome studio banner featuring Rahul Kumawat" aria-hidden="true">
+      </picture>
+      <div class="hero-band-scrim" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <!-- Left: Headline + Claude-style Pixel Agent perched over prompt box -->
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Open to Agentic AI &amp; Backend roles · Mumbai
+          </div>
+          <h1>Rahul Kumawat</h1>
+          <p class="hero-role">Software Engineer at <span class="hl">Nerve Solutions</span> · Trading Risk Systems &amp; Agentic AI</p>
+          <p class="lead">
+            Building performance-critical backend systems in <strong>C#, .NET, C++, and Java</strong> — and reliable agentic tools with <strong>LLMs, LangChain, and MCP</strong>.
+          </p>
+
+          <!-- Interactive Claude-style Pixel Critter perched above prompt box -->
+          <div class="agent-widget" id="agentWidget" data-state="idle">
+            <div class="agent-stage">
+              <button type="button" class="agent-mascot-btn" id="agentMascot" aria-label="Click mini AI agent to open its laptop and type" title="Click me!">
+                <svg class="critter-svg" viewBox="0 0 112 72" width="112" height="72" shape-rendering="crispEdges" aria-hidden="true">
+                  <!-- Floating pixel sparks (only visible when typing) -->
+                  <rect class="cr-spark sp1" x="24" y="10" width="4" height="4"/>
+                  <rect class="cr-spark sp2" x="84" y="6" width="5" height="5"/>
+                  <rect class="cr-spark sp3" x="92" y="20" width="3" height="3"/>
+
+                  <!-- Main critter group (hops gently when active) -->
+                  <g class="cr-body-grp">
+                    <!-- 4 cute stubby pixel legs sitting right on the prompt ledge -->
+                    <rect class="cr-leg cr-leg-1" x="34" y="54" width="6" height="16"/>
+                    <rect class="cr-leg cr-leg-2" x="45" y="54" width="6" height="16"/>
+                    <rect class="cr-leg cr-leg-3" x="61" y="54" width="6" height="16"/>
+                    <rect class="cr-leg cr-leg-4" x="72" y="54" width="6" height="16"/>
+
+                    <!-- Wide blocky terracotta body -->
+                    <rect class="cr-main" x="28" y="22" width="56" height="34"/>
+                    <!-- Top pixel ridge shadow -->
+                    <rect class="cr-hi" x="28" y="22" width="56" height="5"/>
+                    <!-- Subtle bottom shade -->
+                    <rect class="cr-sh" x="28" y="50" width="56" height="6"/>
+
+                    <!-- Side stubby arms (swing in & bounce rapidly on laptop when typing) -->
+                    <rect class="cr-arm cr-arm-l" x="18" y="34" width="10" height="8"/>
+                    <rect class="cr-arm cr-arm-r" x="84" y="34" width="10" height="8"/>
+
+                    <!-- Cute square pixel eyes -->
+                    <g class="cr-eyes">
+                      <rect class="cr-eye" x="40" y="32" width="6" height="8"/>
+                      <rect class="cr-eye" x="66" y="32" width="6" height="8"/>
+                    </g>
+                  </g>
+
+                  <!-- Tiny Pixel Laptop (pops open right in front of critter on click!) -->
+                  <g class="cr-laptop">
+                    <!-- Soft glow behind screen -->
+                    <rect class="cr-glow" x="31" y="38" width="50" height="28"/>
+                    <!-- Hinged laptop lid -->
+                    <g class="cr-lid">
+                      <rect x="34" y="42" width="44" height="22" class="cr-lap-frame"/>
+                      <rect x="37" y="45" width="38" height="16" class="cr-lap-screen"/>
+                      <!-- Mini glowing typed code pixels -->
+                      <rect x="40" y="48" width="14" height="2" class="cr-code cc1"/>
+                      <rect x="40" y="52" width="22" height="2" class="cr-code cc2"/>
+                      <rect x="40" y="56" width="10" height="2" class="cr-code cc3"/>
+                    </g>
+                    <!-- Pixel keyboard base resting flush on prompt box rim -->
+                    <rect x="28" y="64" width="56" height="5" class="cr-lap-base"/>
+                    <rect x="32" y="69" width="48" height="2" class="cr-lap-lip"/>
+                  </g>
+                </svg>
+                <span class="agent-hint mono" id="agentHint">click me</span>
+              </button>
+              <span class="agent-status mono" id="agentStatus">idle</span>
+            </div>
+
+            <!-- Minimal Prompt Box directly under the pixel critter -->
+            <div class="agent-box">
+              <div class="agent-reply" id="agentReply" hidden>
+                <div class="agent-trace mono" id="agentTrace"></div>
+                <p class="agent-answer" id="agentAnswer"></p>
+                <button type="button" class="agent-close" id="agentClose" aria-label="Close agent reply">×</button>
+              </div>
+              <form class="agent-form" id="agentForm" autocomplete="off">
+                <span class="agent-prompt-glyph mono" aria-hidden="true">›</span>
+                <input id="agentInput" type="text" placeholder="Ask my mini agent about Rahul, MCP, or Shayari…" aria-label="Ask mini agent">
+                <button type="submit" class="agent-send" aria-label="Send prompt">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </button>
+              </form>
+              <div class="agent-chips">
+                <button type="button" data-q="who">Who is Rahul?</button>
+                <button type="button" data-q="perf">~40% faster RMS</button>
+                <button type="button" data-q="mcp">MSSQL MCP tool</button>
+                <button type="button" data-q="shayari">Write a Shayari</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="btns hero-ctas">
+            <a class="btn pri" href="https://drive.google.com/file/d/1edEAuRjwenWN_TgIj0YszdMdu3XwC2n8/view?usp=drive_link" target="_blank" rel="noopener">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download Resume
+            </a>
+            <button class="btn copy-btn" type="button" data-copy="kumawatrahul960@gmail.com">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+              Copy Email
+            </button>
+            <a class="btn ghost" href="https://github.com/rk-universe/" target="_blank" rel="noopener">GitHub ↗</a>
+            <a class="btn ghost" href="https://www.linkedin.com/in/rahul-kumawat9" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a class="btn ghost" href="https://leetcode.com/u/rk-universe/" target="_blank" rel="noopener">LeetCode ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bento Quick-Stats Strip -->
+    <section class="hero wrap">
+      <div class="bento hero-bento">
+
+        <!-- Live Mumbai Clock Cell -->
+        <div class="tile span-3 mini-tile clock-tile">
+          <span class="tile-label">
+            <span class="live-dot" aria-hidden="true"></span>
+            LOCAL TIME · IST
+          </span>
+          <div class="clock-time mono" id="istClock">--:--:--</div>
+          <div class="tile-sub">Mumbai, India · UTC+5:30</div>
+        </div>
+
+        <!-- 40% Speedup Metric Cell -->
+        <div class="tile span-3 mini-tile metric-tile">
+          <span class="tile-label">PERFORMANCE WIN</span>
+          <div class="metric-row">
+            <span class="metric-big mono" data-pre="~" data-to="40" data-suf="%">~40%</span>
+            <span class="metric-unit">faster<br>liquidation</span>
+          </div>
+          <div class="bench-bars" aria-label="Relative execution time comparison: optimized is approximately 40 percent faster than baseline">
+            <div class="bench-track">
+              <span class="bench-label mono">Before</span>
+              <span class="bench-bar"><i class="bench-fill base"></i></span>
+            </div>
+            <div class="bench-track">
+              <span class="bench-label mono">After</span>
+              <span class="bench-bar"><i class="bench-fill opt"></i></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Now Building Cell -->
+        <div class="tile span-4 mini-tile now-tile">
+          <span class="tile-label">NOW BUILDING</span>
+          <p class="now-text">
+            Exploring <strong>MCP servers</strong>, multi-step <strong>LangChain</strong> browser agents, and reliable tool-use patterns alongside production C#/.NET systems.
+          </p>
+          <div class="mini-tags">
+            <span>MCP</span><span>LangChain</span><span>.NET</span>
+          </div>
+        </div>
+
+        <!-- Coding Stats Cell -->
+        <div class="tile span-2 mini-tile stats-tile">
+          <span class="tile-label">CP &amp; EXP</span>
+          <div class="stack-stat">
+            <b class="mono" data-to="700" data-suf="+">700+</b>
+            <span>Problems solved</span>
+          </div>
+          <div class="stack-divider"></div>
+          <div class="stack-stat">
+            <b class="mono">Rank 38</b>
+            <span>CodeChef Dec Long</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section wrap" id="experience">
+      <div class="sec-head">
+        <span class="sec-eyebrow mono">01 / EXPERIENCE</span>
+        <h2>Where I've shipped production code</h2>
+      </div>
+      <div class="bento exp-bento">
+        <article class="tile span-6 exp-card">
+          <div class="exp-top">
+            <div>
+              <h3>Software Engineer</h3>
+              <div class="exp-company">Nerve Solutions</div>
+            </div>
+            <span class="date-badge mono">May 2026 – Present</span>
+          </div>
+          <div class="exp-loc mono">Lower Parel, Mumbai · Full-time</div>
+          <ul class="exp-list">
+            <li>Optimized a high-performance <strong>Liquidation Module</strong>, making execution <strong>~40% faster</strong> through algorithmic improvements, efficient resource utilization, and concurrent processing.</li>
+            <li>Built with multithreaded architecture and concurrent execution to improve parallel task throughput in latency-sensitive financial software.</li>
+            <li>Contributed to <strong>NPrime RMS</strong> (Risk Management System), delivering client-specific customizations, enhancements, and business-rule changes.</li>
+            <li>Integrated <strong>Early Pay-in (EPI)</strong> workflows and backend logic into the RMS while preserving compatibility with the existing architecture.</li>
+            <li>Resolved complex defects via root-cause analysis, improving stability and operational reliability.</li>
+          </ul>
+          <div class="tags">
+            <span>C#</span><span>.NET</span><span>C++</span><span>Multithreading</span><span>NPrime RMS</span>
+          </div>
+        </article>
+
+        <article class="tile span-6 exp-card">
+          <div class="exp-top">
+            <div>
+              <h3>Junior Software Engineer</h3>
+              <div class="exp-company">XtremSoft Technologies Pvt Ltd</div>
+            </div>
+            <span class="date-badge mono">Dec 2024 – May 2026</span>
+          </div>
+          <div class="exp-loc mono">Mumbai · Full-time</div>
+          <ul class="exp-list">
+            <li>Built a <strong>Chartered Accountant (CA) Management System</strong> from scratch, owning system architecture, application design, and database schema.</li>
+            <li>Developed a Windows desktop app enabling CAs to manage clients, employees, tasks, and day-to-day operations.</li>
+            <li>Synchronized mobile and desktop (EXE) applications for seamless cross-platform data flow.</li>
+            <li>Implemented backend logic and SQL operations using C#, VB.NET, .NET Framework, and MS SQL Server.</li>
+            <li>Automated file scraping, extraction, and bulk DB inserts with Python; deployed on AWS &amp; Windows Server.</li>
+          </ul>
+          <div class="tags">
+            <span>C#</span><span>VB.NET</span><span>WinForms</span><span>MS SQL Server</span><span>Python</span><span>AWS</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects Section (Tiered for Seniority) -->
+    <section class="section wrap" id="projects">
+      <div class="sec-head">
+        <span class="sec-eyebrow mono">02 / SELECTED WORK</span>
+        <h2>Featured systems &amp; AI builds</h2>
+        <p class="sec-desc">Flagship engineering projects up front, followed by an interactive GAN demo and earlier experiments.</p>
+      </div>
+
+      <!-- Tier 1: Featured Bento Showcase -->
+      <div class="bento featured-bento">
+        <!-- Featured 1: Web Automation (7 cols) -->
+        <article class="tile span-7 feat-card">
+          <div class="feat-visual" aria-hidden="true">
+            <svg viewBox="0 0 560 150" class="arch-svg" role="img">
+              <defs>
+                <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="currentColor" opacity="0.55"/>
+                </marker>
+              </defs>
+              <g class="svg-flow">
+                <rect x="16" y="42" width="108" height="66" rx="10" class="svg-node"/>
+                <text x="70" y="70" text-anchor="middle" class="svg-lbl">USER</text>
+                <text x="70" y="88" text-anchor="middle" class="svg-title">Natural Prompt</text>
+
+                <line x1="124" y1="75" x2="154" y2="75" class="svg-edge" marker-end="url(#arr)"/>
+
+                <rect x="158" y="32" width="128" height="86" rx="10" class="svg-node accent-node"/>
+                <text x="222" y="60" text-anchor="middle" class="svg-lbl-acc">AGENT CORE</text>
+                <text x="222" y="79" text-anchor="middle" class="svg-title">LangChain</text>
+                <text x="222" y="96" text-anchor="middle" class="svg-sub">NVIDIA Nemotron</text>
+
+                <line x1="286" y1="75" x2="316" y2="75" class="svg-edge" marker-end="url(#arr)"/>
+
+                <rect x="320" y="42" width="108" height="66" rx="10" class="svg-node"/>
+                <text x="374" y="70" text-anchor="middle" class="svg-lbl">DOM PARSER</text>
+                <text x="374" y="88" text-anchor="middle" class="svg-title">HTML Structure</text>
+
+                <line x1="428" y1="75" x2="458" y2="75" class="svg-edge" marker-end="url(#arr)"/>
+
+                <rect x="462" y="42" width="82" height="66" rx="10" class="svg-node"/>
+                <text x="503" y="70" text-anchor="middle" class="svg-lbl">DRIVER</text>
+                <text x="503" y="88" text-anchor="middle" class="svg-title">Selenium</text>
+
+                <path d="M 503 108 L 503 130 Q 503 136 497 136 L 228 136 Q 222 136 222 130 L 222 121" fill="none" class="svg-edge-dash" marker-end="url(#arr)"/>
+                <text x="362" y="131" text-anchor="middle" class="svg-loop">feedback loop: page state → next action</text>
+              </g>
+            </svg>
+          </div>
+          <div class="feat-body">
+            <div class="feat-meta">
+              <span class="badge-acc mono">FEATURED · AGENTIC AI</span>
+              <span class="mono-num mono">01</span>
+            </div>
+            <h3>AI-Powered Web Automation</h3>
+            <p>A single natural-language prompt drives a live browser through Selenium. The LLM inspects page HTML structure iteratively, planning clicks, inputs, and multi-page flows inside a Dockerized runner.</p>
+            <div class="feat-foot">
+              <div class="tags">
+                <span>LangChain</span><span>NVIDIA Nemotron</span><span>Selenium</span><span>Docker</span>
+              </div>
+              <a class="lk" href="https://github.com/rk-universe/WebAutomation" target="_blank" rel="noopener">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Featured 2: MSSQL MCP Server (5 cols) -->
+        <article class="tile span-5 feat-card">
+          <div class="feat-visual terminal-mock" aria-hidden="true">
+            <div class="tm-bar">
+              <span class="tm-dots"><i></i><i></i><i></i></span>
+              <span class="tm-title mono">mcp://mssql-server</span>
+            </div>
+            <div class="tm-body mono">
+              <div class="tm-line"><span class="tm-k">tool</span> export_schema_zip(<span class="tm-s">"dbo"</span>)</div>
+              <div class="tm-line muted">  ↳ procs + tables → schema_dump.zip</div>
+              <div class="tm-line"><span class="tm-k">tool</span> diff_tables(<span class="tm-s">"prod"</span>, <span class="tm-s">"stage"</span>)</div>
+              <div class="tm-line ok">  ✓ 2 column deltas found</div>
+              <div class="tm-line"><span class="tm-k">out</span>  ALTER TABLE Orders ADD Status INT;</div>
+            </div>
+          </div>
+          <div class="feat-body">
+            <div class="feat-meta">
+              <span class="badge-acc mono">FEATURED · MCP TOOLING</span>
+              <span class="mono-num mono">02</span>
+            </div>
+            <h3>MSSQL MCP Server</h3>
+            <p>Extended a Python Model Context Protocol library with real database management tools: zipped exports of stored procedures &amp; tables, table comparisons, and automated <code>ALTER TABLE</code> sync scripts.</p>
+            <div class="feat-foot">
+              <div class="tags">
+                <span>Python</span><span>MSSQL</span><span>MCP</span>
+              </div>
+              <a class="lk" href="https://github.com/rk-universe/mcp_servers" target="_blank" rel="noopener">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Featured 3: SDXL Fine-Tuning (5 cols) -->
+        <article class="tile span-5 feat-card">
+          <div class="feat-visual" aria-hidden="true">
+            <svg viewBox="0 0 380 150" class="arch-svg" role="img">
+              <g>
+                <rect x="14" y="30" width="84" height="90" rx="10" class="svg-node"/>
+                <rect x="26" y="46" width="26" height="32" rx="4" class="svg-mini-card"/>
+                <rect x="34" y="54" width="26" height="32" rx="4" class="svg-mini-card mid"/>
+                <rect x="42" y="62" width="26" height="32" rx="4" class="svg-mini-card top"/>
+                <text x="56" y="109" text-anchor="middle" class="svg-lbl">USER PHOTOS</text>
+
+                <line x1="98" y1="75" x2="128" y2="75" class="svg-edge" marker-end="url(#arr)"/>
+
+                <rect x="132" y="26" width="118" height="98" rx="10" class="svg-node accent-node"/>
+                <text x="191" y="55" text-anchor="middle" class="svg-lbl-acc">FINE-TUNING</text>
+                <text x="191" y="76" text-anchor="middle" class="svg-title">SDXL +</text>
+                <text x="191" y="93" text-anchor="middle" class="svg-title">DreamBooth</text>
+                <text x="191" y="111" text-anchor="middle" class="svg-sub">low-VRAM setup</text>
+
+                <line x1="250" y1="75" x2="280" y2="75" class="svg-edge" marker-end="url(#arr)"/>
+
+                <rect x="284" y="30" width="82" height="90" rx="10" class="svg-node"/>
+                <circle cx="325" cy="64" r="16" class="svg-mini-orb"/>
+                <text x="325" y="100" text-anchor="middle" class="svg-title">Custom</text>
+                <text x="325" y="113" text-anchor="middle" class="svg-lbl">OUTPUT</text>
+              </g>
+            </svg>
+          </div>
+          <div class="feat-body">
+            <div class="feat-meta">
+              <span class="badge-acc mono">FEATURED · GENERATIVE AI</span>
+              <span class="mono-num mono">03</span>
+            </div>
+            <h3>SDXL DreamBooth Fine-Tuning</h3>
+            <p>Personalized image generation pipeline that fine-tunes Stable Diffusion XL on user-uploaded photos — tuned to run on minimal GPU resources with Firebase integration.</p>
+            <div class="feat-foot">
+              <div class="tags">
+                <span>DreamBooth</span><span>Hugging Face</span><span>Firebase</span>
+              </div>
+              <a class="lk" href="https://github.com/rk-universe/ImageInfy" target="_blank" rel="noopener">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Interactive Showcase: Pix2Pix Before/After Slider (7 cols) -->
+        <article class="tile span-7 demo-card">
+          <div class="demo-left">
+            <div class="compare" id="pixCompare" style="--pos:50%">
+              <img class="compare-after" id="pixAfter" src="images/pix2pix-einstein-after.png" alt="Pix2Pix GAN colorized output">
+              <div class="compare-before-wrap">
+                <img class="compare-before" id="pixBefore" src="images/pix2pix-einstein-before.png" alt="Original black and white input image">
+              </div>
+              <span class="compare-tag tag-left mono">B&amp;W Input</span>
+              <span class="compare-tag tag-right mono">Pix2Pix Output</span>
+              <div class="compare-divider" aria-hidden="true">
+                <span class="compare-handle">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18-6-6 6-6M15 6l6 6-6 6"/></svg>
+                </span>
+              </div>
+              <input class="compare-range" id="pixRange" type="range" min="0" max="100" value="50" aria-label="Compare black and white input with Pix2Pix colorized output">
+            </div>
+          </div>
+          <div class="demo-right">
+            <div class="feat-meta">
+              <span class="badge-acc mono">INTERACTIVE DEMO · GAN</span>
+              <span class="mono-num mono">04</span>
+            </div>
+            <h3>Gray-to-Color Pix2Pix</h3>
+            <p>Drag the slider to compare real inputs and colorized outputs generated by my CelebA-trained Pix2Pix GAN (TensorFlow &amp; Streamlit).</p>
+            <div class="sample-switch" role="group" aria-label="Select Pix2Pix sample image">
+              <button type="button" class="sample-btn on" data-before="images/pix2pix-einstein-before.png" data-after="images/pix2pix-einstein-after.png" data-alt="Albert Einstein">Einstein</button>
+              <button type="button" class="sample-btn" data-before="images/pix2pix-portrait1-before.png" data-after="images/pix2pix-portrait1-after.png" data-alt="Studio portrait 1">Portrait 1</button>
+              <button type="button" class="sample-btn" data-before="images/pix2pix-portrait2-before.png" data-after="images/pix2pix-portrait2-after.png" data-alt="Studio portrait 2">Portrait 2</button>
+            </div>
+            <div class="demo-note mono">Actual model outputs · Weights on Hugging Face</div>
+            <div class="feat-foot">
+              <div class="tags">
+                <span>Pix2Pix GAN</span><span>TensorFlow</span><span>Streamlit</span>
+              </div>
+              <a class="lk" href="https://github.com/rk-universe/Gray-to-Color-Image-Translation" target="_blank" rel="noopener">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Interactive Showcase 2: Shayari Generator (LSTM) (12 cols) -->
+        <article class="tile span-12 shayari-card">
+          <div class="shayari-visual">
+            <div class="sh-top">
+              <div class="tm-bar-inline">
+                <span class="tm-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="tm-title mono">lstm_shayari.generate()</span>
+              </div>
+              <span class="sh-step mono" id="shStep">17 / 17 tokens</span>
+            </div>
+            <div class="sh-body">
+              <div class="sh-seed mono">seed: <span id="shSeed">"fir wahi"</span></div>
+              <blockquote class="sh-quote" id="shOutput" aria-live="polite">
+                <span>fir wahi dil ki guzarish</span>
+                <span>fir wahi unka guroor</span>
+                <span>fir wahi unki shararat</span>
+                <span>fir wahi mera qasoor</span>
+              </blockquote>
+              <div class="sh-arch mono">Embedding(3748, 100) → LSTM(150) → Dense(3748, softmax)</div>
+            </div>
+            <div class="sh-controls">
+              <div class="sample-switch" role="group" aria-label="Select Shayari sample">
+                <button type="button" class="sh-sample-btn on" data-sample="fir">"fir wahi"</button>
+                <button type="button" class="sh-sample-btn" data-sample="chand">"chand"</button>
+              </div>
+              <button type="button" class="btn sh-replay" id="shReplay">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                Replay tokens
+              </button>
+            </div>
+          </div>
+          <div class="shayari-info">
+            <div class="feat-meta">
+              <span class="badge-acc mono">INTERACTIVE DEMO · NLP / LSTM</span>
+              <span class="mono-num mono">05</span>
+            </div>
+            <h3>Shayari Generator</h3>
+            <p>Sequence-to-sequence poetry model trained on <strong>10,000 web-scraped Shayaris</strong> (3,748-token vocabulary, 50 epochs) to generate expressive Roman-Hindi verses word by word from a seed phrase.</p>
+            <div class="demo-note mono">Actual model outputs from lstm_project.ipynb · Pick a seed or replay token generation</div>
+            <div class="feat-foot">
+              <div class="tags">
+                <span>TensorFlow</span><span>Keras LSTM</span><span>NLP</span><span>Python</span>
+              </div>
+              <a class="lk" href="https://github.com/rk-universe/Shayari_generation_using_LSTM" target="_blank" rel="noopener">GitHub →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Tier 2: More Experiments -->
+      <div class="archive-head">
+        <div>
+          <h3 class="archive-title">More Projects &amp; Experiments</h3>
+          <p class="archive-sub">Earlier ML, computer vision, Web3, and utility builds.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button type="button" class="on" data-f="all">All <span class="cnt">5</span></button>
+          <button type="button" data-f="ai">AI / ML <span class="cnt">3</span></button>
+          <button type="button" data-f="web">Web <span class="cnt">2</span></button>
+        </div>
+      </div>
+
+      <div class="archive-grid" id="archiveGrid">
+        <article class="tile mini-proj" data-c="ai">
+          <div class="mp-top"><span class="mono mp-idx">01</span><a class="mp-link" href="https://github.com/rk-universe/Hand_gesture_By_CNN" target="_blank" rel="noopener" aria-label="Hand Gesture Control on GitHub">↗</a></div>
+          <h4>Hand Gesture Control</h4>
+          <p>Custom dataset + CNN + OpenCV pipeline to control the screen and play Chrome Dino.</p>
+          <div class="tags"><span>CNN</span><span>OpenCV</span><span>Python</span></div>
+        </article>
+
+        <article class="tile mini-proj" data-c="ai">
+          <div class="mp-top"><span class="mono mp-idx">02</span><a class="mp-link" href="https://github.com/rk-universe/skin_cancer_classification" target="_blank" rel="noopener" aria-label="Skin Cancer Classification on GitHub">↗</a></div>
+          <h4>Skin Cancer Classification</h4>
+          <p>Deep learning CNN trained on the HAM10000 dataset to classify skin lesions.</p>
+          <div class="tags"><span>CNN</span><span>Deep Learning</span><span>Python</span></div>
+        </article>
+
+        <article class="tile mini-proj" data-c="ai">
+          <div class="mp-top"><span class="mono mp-idx">03</span><a class="mp-link" href="https://github.com/rk-universe/Similar_Product_Recomender" target="_blank" rel="noopener" aria-label="Similar Product Recommender on GitHub">↗</a></div>
+          <h4>Similar Product Recommender</h4>
+          <p>Fashion finder powered by ImageNet embeddings and nearest-neighbor search.</p>
+          <div class="tags"><span>Embeddings</span><span>k-NN</span></div>
+        </article>
+
+        <article class="tile mini-proj" data-c="web">
+          <div class="mp-top"><span class="mono mp-idx">04</span><a class="mp-link" href="https://github.com/rk-universe/fund-collector" target="_blank" rel="noopener" aria-label="Blockchain Fundraising Platform on GitHub">↗</a></div>
+          <h4>Blockchain Fundraising dApp</h4>
+          <p>Smart-contract platform for transparent campaigns, donations, and fund release.</p>
+          <div class="tags"><span>React</span><span>Hardhat</span><span>Polygon</span></div>
+        </article>
+
+        <article class="tile mini-proj" data-c="web">
+          <div class="mp-top"><span class="mono mp-idx">05</span><a class="mp-link" href="https://github.com/rk-universe/SendFileByQr" target="_blank" rel="noopener" aria-label="QR File Transfer on GitHub">↗</a></div>
+          <h4>QR File Transfer</h4>
+          <p>Transfer files between PC and mobile, or mobile to mobile, by scanning a QR code.</p>
+          <div class="tags"><span>JavaScript</span><span>Web</span></div>
+        </article>
+      </div>
+
+      <div class="more-gh">
+        <a class="btn ghost" href="https://github.com/rk-universe/" target="_blank" rel="noopener">Browse all repositories on GitHub ↗</a>
+      </div>
+    </section>
+
+    <!-- About + Education / Achievements Bento -->
+    <section class="section wrap" id="about">
+      <div class="sec-head">
+        <span class="sec-eyebrow mono">03 / BACKGROUND</span>
+        <h2>Engineering systems, pivoting deeper into AI</h2>
+      </div>
+      <div class="bento about-bento">
+        <div class="tile span-7 about-card">
+          <p>I'm a Software Engineer with a <strong>B.E. in Computer Science &amp; Engineering (AI &amp; ML)</strong> from Lokmanya Tilak College of Engineering, Mumbai University (CGPA 8.5/10).</p>
+          <p>At <strong>Nerve Solutions</strong>, I work on trading and risk management software where speed and correctness matter: multithreaded processing, algorithmic optimization, and root-cause debugging. Previously, I built a CA management platform from scratch at <strong>XtremSoft</strong> — owning architecture, system design, and database design.</p>
+          <p>My direction is <strong>Agentic AI engineering</strong> — combining production engineering discipline with LLM-driven browser automation, Model Context Protocol (MCP) tooling, and generative model fine-tuning.</p>
+        </div>
+
+        <div class="tile span-5 edu-card">
+          <div class="edu-block">
+            <span class="tile-label">EDUCATION</span>
+            <h4>B.E. Computer Science &amp; Engineering (AI &amp; ML)</h4>
+            <p class="mono-meta">Lokmanya Tilak College of Engineering · 2020 – 2024 · CGPA 8.5/10</p>
+          </div>
+          <div class="stack-divider"></div>
+          <div class="edu-block">
+            <span class="tile-label">HIGHLIGHTS &amp; CERTS</span>
+            <ul class="ach-list">
+              <li><b>CodeChef Rank 38</b> — December Long Challenge · 700+ solved</li>
+              <li>Google Cloud: all 4 milestones + Big Data &amp; ML cert</li>
+              <li>AWS Emerging Talent Community member</li>
+              <li>Data Science &amp; ML Intern, Ybi Foundation (98% accuracy)</li>
+              <li>Active open-source contributor</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Bento (Deduplicated) -->
+    <section class="section wrap" id="skills">
+      <div class="sec-head">
+        <span class="sec-eyebrow mono">04 / TECH STACK</span>
+        <h2>Tools &amp; domains I work in</h2>
+      </div>
+      <div class="bento skills-bento">
+        <div class="tile span-12 skill-card skill-highlight">
+          <div class="skill-head">
+            <h3>AI &amp; Agentic Development</h3>
+            <span class="badge-acc mono">PRIMARY FOCUS</span>
+          </div>
+          <div class="chips">
+            <span>LLMs</span><span>LangChain</span><span>MCP (Model Context Protocol)</span><span>LLM Browser Automation</span><span>NVIDIA Nemotron</span><span>Hugging Face</span><span>Stable Diffusion &amp; DreamBooth</span><span>TensorFlow</span><span>NLP</span><span>Computer Vision (OpenCV)</span><span>CNN · LSTM · GAN</span>
+          </div>
+        </div>
+
+        <div class="tile span-6 skill-card">
+          <h3>Languages</h3>
+          <div class="chips">
+            <span>C#</span><span>VB.NET</span><span>C++</span><span>Java</span><span>Python</span><span>JavaScript</span><span>PHP</span><span>R</span><span>SQL</span>
+          </div>
+        </div>
+
+        <div class="tile span-6 skill-card">
+          <h3>Frameworks &amp; Web</h3>
+          <div class="chips">
+            <span>.NET</span><span>.NET Framework</span><span>WinForms</span><span>DevExpress</span><span>React.js</span><span>Flask</span><span>Node.js</span>
+          </div>
+        </div>
+
+        <div class="tile span-6 skill-card">
+          <h3>Tools &amp; Platforms</h3>
+          <div class="chips">
+            <span>MS SQL Server</span><span>AWS</span><span>Git &amp; GitHub</span><span>Docker</span><span>Kubernetes</span><span>Jenkins</span><span>Windows Server</span><span>Linux</span>
+          </div>
+        </div>
+
+        <div class="tile span-6 skill-card">
+          <h3>Core Engineering</h3>
+          <div class="chips">
+            <span>Multithreading</span><span>Concurrent Programming</span><span>Performance Optimization</span><span>Backend Engineering</span><span>Risk Management Systems</span><span>OOP</span><span>SDLC</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Bento -->
+    <section class="section wrap" id="contact">
+      <div class="tile contact-card">
+        <span class="sec-eyebrow mono">05 / GET IN TOUCH</span>
+        <h2>Let's build something fast &amp; reliable.</h2>
+        <p>Open to Software Engineering, Backend Systems, and Agentic AI opportunities — Mumbai or remote. Email or LinkedIn is the fastest way to reach me.</p>
+        <div class="btns contact-btns">
+          <button class="btn pri copy-btn" type="button" data-copy="kumawatrahul960@gmail.com">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+            kumawatrahul960@gmail.com
+          </button>
+          <a class="btn" href="mailto:kumawatrahul960@gmail.com">Send Email ↗</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/rahul-kumawat9" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn ghost" href="https://github.com/rk-universe/" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="btn ghost" href="https://leetcode.com/u/rk-universe/" target="_blank" rel="noopener">LeetCode ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>© <span id="yr"></span> Rahul Kumawat · Built in Mumbai</span>
+    <a href="#top" class="mono">Back to top ↑</a>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+    <span id="toastMsg">Copied to clipboard</span>
+  </div>
+
+  <button id="up" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
